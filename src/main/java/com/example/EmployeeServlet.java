@@ -20,7 +20,7 @@ public class EmployeeServlet extends HttpServlet {
         response.getWriter().println(
             "<html><body style='font-family:Arial;text-align:center;'>"
             + "<h1>Employee Portal</h1>"
-            + "<h2>Welcome!</h2>"
+            + "<h2>Welcome to Employee Portal</h2>"
             + "<p>Application deployed successfully using Jenkins CI/CD.</p>"
             + "</body></html>"
         );
